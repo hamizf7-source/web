@@ -1,0 +1,19 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next
+/out
+
+# local environment files
+.env*.local
+
+# Vercel
+.vercel
+
+# misc
+.DS_Store
+*.log
+
+# Codex scratch space
+/work
